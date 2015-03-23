@@ -15,7 +15,7 @@
 | CI_KR_Chart | solutions  | Yes  |   |   |
 | Coordinate | w/WAB  | Yes  |   |   |
 | CostAnalysis | solutions  | No  |   |   |
-| Directions | w/WAB  | Yes  | Yes  |   |
+| Directions | w/WAB  | Yes  |   |   |
 | DirectionsWithBarriers | solutions  |   |   |   |
 | Draw | w/WAB  | Yes  |   |   |
 | eBasemapGallery | Beta 1.1  | Yes  |   |   |
