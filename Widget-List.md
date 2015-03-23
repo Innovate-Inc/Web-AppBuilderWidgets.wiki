@@ -1,41 +1,51 @@
 ### Widgets included in this repository
-| Widget Name  | Has Been QA | Issues  |   |   |
+*w/WAB = this widget came with the WAB
+*Solutions = widget came from https://github.com/Esri/solutions-webappbuilder-widgets Repository
+
+| Widget Name  | version | QA'ed  | Issues  |   |
 |---|---|---|---|---|
-| About | Yes  |   |   |   |
-| Analysis  | Yes  |   |   |   |
-| Attribute Table | Yes  |   |   |   |
-| BasemapGallery | Yes  |   |   |   |
-| BatchEditor | Yes  |   |   |   |
-| BombThreat | Yes  |   |   |   |
-| Bookmark | Yes  |   |   |   |
-| Chart | Yes  |   |   |   |
-| CI_KR_Chart | Yes  |   |   |   |
-| Coordinate | Yes  |   |   |   |
-| CostAnalysis | Yes  |   |   |   |
-| Directions | Yes  |   |   |   |
-| DirectionsWithBarriers | Yes  |   |   |   |
-| Draw | Yes  |   |   |   |
-| eBasemapGallery | Yes  |   |   |   |
-| Edit | Yes  |   |   |   |
-| ElevationProfile | Yes  |   |   |   |
-| elpaso | Yes  |   |   |   |
-| ERG | Yes  |   |   |   |
-| eSearch | Yes  |   |   |   |
-| Geocoder | Yes  |   |   |   |
-| GeoLookup | Yes  |   |   |   |
-| Geoprocessing | Yes  |   |   |   |
-| HomeButton | Yes  |   |   |   |
-| Identify | Yes  |   |   |   |
-| ImageInfo | Yes  |   |   |   |
-| ImageMensuration | Yes  |   |   |   |
-| ImageProperties | Yes  |   |   |   |
-| ImageSelect | Yes  |   |   |   |
-| LayerList | Yes  |   |   |   |
-| Legend | Yes  |   |   |   |
-| Measurement | Yes  |   |   |   |
-| MissionEditor | Yes  |   |   |   |
-| MyLocation | Yes  |   |   |   |
-| NetworkTrace | Yes  |   |   |   |
-| NetworkTrace | Yes  |   |   |   |
-| NetworkTrace | Yes  |   |   |   |
-| NetworkTrace | Yes  |   |   |   |
+| About | w/WAB  | Yes  |   |   |
+| Analysis  | w/WAB  | Yes  |   |   |
+| Attribute Table | w/WAB  | Yes  |   |   |
+| BasemapGallery | w/WAB  | Yes  |   |   |
+| BatchEditor | solutions  | Yes  |   |   |
+| BombThreat | solutions  | Yes  |   |   |
+| Bookmark | w/WAB  | Yes  |   |   |
+| Chart | w/WAB  | Yes  |   |   |
+| CI_KR_Chart | solutions  | Yes  |   |   |
+| Coordinate | w/WAB  | Yes  |   |   |
+| CostAnalysis | solutions  | No  |   |   |
+| Directions | w/WAB  | Yes  | Yes  |   |
+| DirectionsWithBarriers | solutions  |   |   |   |
+| Draw | w/WAB  | Yes  |   |   |
+| eBasemapGallery | Beta 1.1  | Yes  |   |   |
+| Edit | w/WAB  | Yes  |   |   |
+| ElevationProfile | 1.1  | Yes  | Not working in WAB 1.1  |   |
+| elpaso |   | Yes  |   |   |
+| ERG | solutions  | Yes  |   |   |
+| eSearch | 1.1.0.1  | No  |   |   |
+| Geocoder | w/WAB  | Yes  |   |   |
+| GeoLookup | solutions  | No  |   |   |
+| Geoprocessing | w/WAB  | No  |   |   |
+| HomeButton | w/WAB  | Yes  |   |   |
+| Identify | w/WAB  | Yes  |   |   |
+| ImageInfo | solutions  | No  |   |   |
+| ImageMensuration | solutions  | No  |   |   |
+| ImageProperties | solutions  | No  |   |   |
+| ImageSelect | solutions  | No  |   |   |
+| LayerList | w/WAB  | Yes  |   |   |
+| Legend | w/WAB  | Yes  |   |   |
+| Measurement | w/WAB  | Yes  |   |   |
+| MissionEditor | solutions  | Yes  |   |   |
+| MyLocation | w/WAB  | Yes  |   |   |
+| NetworkTrace | solutions  | No |   |   |
+| OverviewMap | w/WAB  | Yes  |   |   |
+| Print | w/WAB  | Yes  |   |   |
+| Query | w/WAB  | Yes  |   |   |
+| Scalebar | w/WAB  | Yes  |   |   |
+| ServiceFeasibility | solutions  | No  |   |   |
+| Share | 1.1.1  | Yes  |   |   |
+| Splash | w/WAB  | Yes  |   |   |
+| StreetView | 1.1  | Yes  |   |   |
+| StreetViewPopup |   | Yes  |   |   |
+| Swipe | w/WAB  | Yes  |   |   |
