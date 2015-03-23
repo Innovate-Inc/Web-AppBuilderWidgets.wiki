@@ -16,7 +16,7 @@
 | Coordinate | w/WAB  | Yes  |   |   |
 | CostAnalysis | solutions  | No  |   |   |
 | Directions | w/WAB  | Yes  |   |   |
-| DirectionsWithBarriers | solutions  |   |   |   |
+| DirectionsWithBarriers | solutions  | No  |   |   |
 | Draw | w/WAB  | Yes  |   |   |
 | eBasemapGallery | Beta 1.1  | Yes  |   |   |
 | Edit | w/WAB  | Yes  |   |   |
