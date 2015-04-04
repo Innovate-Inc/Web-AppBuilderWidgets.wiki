@@ -50,3 +50,4 @@
 | StreetView | 1.1  | Yes  |   |   |
 | StreetViewPopup |   | Yes  |   |   |
 | Swipe | w/WAB  | Yes  |   |   |
+| TimeSlider | w/WAB  | Yes  |   |   |
