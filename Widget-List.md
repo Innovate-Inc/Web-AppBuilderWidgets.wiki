@@ -1,6 +1,6 @@
 ### Widgets included in this repository
- *w/WAB = this widget came with the WAB (Developers Edition 1.1)
- *Solutions = widget came from https://github.com/Esri/solutions-webappbuilder-widgets Repository
+ * w/WAB = this widget came with the WAB (Developers Edition 1.1)
+ * Solutions = widget came from https://github.com/Esri/solutions-webappbuilder-widgets Repository
 
 | Widget Name  | version | QA'ed  | Issues  |   |
 |---|---|---|---|---|
