@@ -2,7 +2,8 @@
  * w/WAB = this widget came with the WAB (Developers Edition 1.1)
  * Solutions = widget came from https://github.com/Esri/solutions-webappbuilder-widgets Repository
 
-| Widget Name  | version | QA'ed  | Issues  |   |
+####Widgets that come with the Web Appbuilder
+| Widget Name  | version | Updated  | Issues  |   |
 |---|---|---|---|---|
 | About | w/WAB  | Yes  |   |   |
 | Analysis  | w/WAB  | Yes  |   |   |
