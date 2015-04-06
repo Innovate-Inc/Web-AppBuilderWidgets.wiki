@@ -29,31 +29,31 @@
 | TimeSlider | 1/19/15  |   |   |
 
 ####Widget from https://github.com/Esri/solutions-webappbuilder-widgets Repository
-| Widget Name  | version | Updated  | Issues  |   |
+| Widget Name  | Updated  | Issues  |   |
 |---|---|---|---|---|
-| BatchEditor | solutions  | Yes  |   |   |
-| BombThreat | solutions  | Yes  |   |   |
-| CI_KR_Chart | solutions  | Yes  |   |   |
-| CostAnalysis | solutions  | No  |   |   |
-| DirectionsWithBarriers | solutions  | No  |   |   |
-| ERG | solutions  | Yes  |   |   |
-| GeoLookup | solutions  | No  |   |   |
-| ImageInfo | solutions  | No  |   |   |
-| ImageMensuration | solutions  | No  |   |   |
-| ImageProperties | solutions  | No  |   |   |
-| ImageSelect | solutions  | No  |   |   |
-| MissionEditor | solutions  | Yes  |   |   |
-| NetworkTrace | solutions  | No |   |   |
-| ServiceFeasibility | solutions  | No  |   |   |
+| BatchEditor | 4/6/15  |   |   |
+| BombThreat | 4/6/15  |   |   |
+| CI_KR_Chart | 4/6/15  |   |   |
+| CostAnalysis | 4/6/15  |   |   |
+| DirectionsWithBarriers | 4/6/15  |   |   |
+| ERG |  4/6/15  |   |   |
+| GeoLookup | 4/6/15  |   |   |
+| ImageInfo | 4/6/15  |   |   |
+| ImageMensuration | 4/6/15  |   |   |
+| ImageProperties | 4/6/15  |   |   |
+| ImageSelect | 4/6/15  |   |   |
+| MissionEditor | 4/6/15  |   |   |
+| NetworkTrace | 4/6/15 |   |   |
+| ServiceFeasibility | 4/6/15  |   |   |
 
 ####Custom Widgets
 | Widget Name  | version | Updated  | Issues  |   |
 |---|---|---|---|---|
-| eBasemapGallery | Beta 1.1  | Yes  |   |   |
-| ElevationProfile | 1.1.2  | Yes  |   |   |
-| elpaso |   | Yes  |   |   |
-| eSearch | 1.1.3  | No  |   |   |
-| Identify | 1.1.1  | Yes  |   |   |
-| Share | 1.1.2  | Yes  |   |   |
-| StreetView | 1.1  | Yes  |   |   |
-| StreetViewPopup |   | Yes  |   |   |
+| eBasemapGallery | Beta 1.1  | 4/6/15  |   |   |
+| ElevationProfile | 1.1.2  | 4/6/15  |   |   |
+| elpaso |   | 4/6/15  |   |   |
+| eSearch | 1.1.3  | 4/6/15  |   |   |
+| Identify | 1.1.1  | 4/6/15  |   |   |
+| Share | 1.1.2  | 4/6/15  |   |   |
+| StreetView | 1.1  | 4/6/15  |   |   |
+| StreetViewPopup |   | 4/6/15  |   |   |
