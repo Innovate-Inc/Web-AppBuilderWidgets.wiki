@@ -56,4 +56,4 @@
 | Identify | 1.1.1  | 4/6/15  |   |   |
 | Share | 1.1.2  | 4/6/15  |   |   |
 | StreetView | 1.1  | 4/6/15  |   |   |
-| StreetViewPopup |   | 4/6/15  |   |   |
+| StreetViewPopup | 1.1.0.1  | 4/6/15  |   |   |
