@@ -1,7 +1,6 @@
 ### Widgets included in this repository
-*w/WAB = this widget came with the WAB
-
-*Solutions = widget came from https://github.com/Esri/solutions-webappbuilder-widgets Repository
+ *w/WAB = this widget came with the WAB (Developers Edition 1.1)
+ *Solutions = widget came from https://github.com/Esri/solutions-webappbuilder-widgets Repository
 
 | Widget Name  | version | QA'ed  | Issues  |   |
 |---|---|---|---|---|
@@ -21,15 +20,15 @@
 | Draw | w/WAB  | Yes  |   |   |
 | eBasemapGallery | Beta 1.1  | Yes  |   |   |
 | Edit | w/WAB  | Yes  |   |   |
-| ElevationProfile | 1.1  | Yes  | Not working in WAB 1.1  |   |
+| ElevationProfile | 1.1.2  | Yes  |   |   |
 | elpaso |   | Yes  |   |   |
 | ERG | solutions  | Yes  |   |   |
-| eSearch | 1.1.0.1  | No  |   |   |
+| eSearch | 1.1.3  | No  |   |   |
 | Geocoder | w/WAB  | Yes  |   |   |
 | GeoLookup | solutions  | No  |   |   |
 | Geoprocessing | w/WAB  | No  |   |   |
 | HomeButton | w/WAB  | Yes  |   |   |
-| Identify | w/WAB  | Yes  |   |   |
+| Identify | 1.1.1  | Yes  |   |   |
 | ImageInfo | solutions  | No  |   |   |
 | ImageMensuration | solutions  | No  |   |   |
 | ImageProperties | solutions  | No  |   |   |
@@ -45,7 +44,7 @@
 | Query | w/WAB  | Yes  |   |   |
 | Scalebar | w/WAB  | Yes  |   |   |
 | ServiceFeasibility | solutions  | No  |   |   |
-| Share | 1.1.1  | Yes  |   |   |
+| Share | 1.1.2  | Yes  |   |   |
 | Splash | w/WAB  | Yes  |   |   |
 | StreetView | 1.1  | Yes  |   |   |
 | StreetViewPopup |   | Yes  |   |   |
