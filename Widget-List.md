@@ -3,30 +3,30 @@
 ####Widgets that come with the Web Appbuilder(Developers Edition 1.1)
 | Widget Name  | Updated  | Issues  |   |
 |---|---|---|---|---|
-| About | 1/19/15  |   |   |
-| Analysis  | 1/19/15  |   |   |
-| Attribute Table | 1/19/15  |   |   |
-| BasemapGallery | 1/19/15  |   |   |
-| Bookmark | 1/19/15  |   |   |
-| Chart | 1/19/15  |   |   |
-| Coordinate | 1/19/15  |   |   |
-| Directions | 1/19/15  |   |   |
-| Draw | 1/19/15  |   |   |
-| Edit | 1/19/15  |   |   |
-| Geocoder | 1/19/15  |   |   |
-| Geoprocessing | 1/19/15  |   |   |
-| HomeButton | 1/19/15  |   |   |
-| LayerList | 1/19/15  |   |   |
-| Legend | 1/19/15  |   |   |
-| Measurement | 1/19/15  |   |   |
-| MyLocation | 1/19/15  |   |   |
-| OverviewMap | 1/19/15  |   |   |
-|Print | 1/19/15  |   |   |
-| Query | 1/19/15  |   |   |
-| Scalebar | 1/19/15  |   |   |
-| Splash | 1/19/15  |   |   |
-| Swipe | 1/19/15  |   |   |
-| TimeSlider | 1/19/15  |   |   |
+| About | 3/19/15  |   |   |
+| Analysis  | 3/19/15  |   |   |
+| Attribute Table | 3/19/15  |   |   |
+| BasemapGallery | 3/19/15  |   |   |
+| Bookmark | 3/19/15  |   |   |
+| Chart | 3/19/15  |   |   |
+| Coordinate | 3/19/15  |   |   |
+| Directions | 3/19/15  |   |   |
+| Draw | 3/19/15  |   |   |
+| Edit | 3/19/15  |   |   |
+| Geocoder | 3/19/15  |   |   |
+| Geoprocessing | 3/19/15  |   |   |
+| HomeButton | 3/19/15  |   |   |
+| LayerList | 3/19/15  |   |   |
+| Legend | 3/19/15  |   |   |
+| Measurement | 3/19/15  |   |   |
+| MyLocation | 3/19/15  |   |   |
+| OverviewMap | 3/19/15  |   |   |
+|Print | 3/19/15  |   |   |
+| Query | 3/19/15  |   |   |
+| Scalebar | 3/19/15  |   |   |
+| Splash | 3/19/15  |   |   |
+| Swipe | 3/19/15  |   |   |
+| TimeSlider | 3/19/15  |   |   |
 
 ####Widget from https://github.com/Esri/solutions-webappbuilder-widgets Repository
 | Widget Name  | Updated  | Issues  |   |
