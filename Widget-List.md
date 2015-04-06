@@ -1,32 +1,32 @@
 ### Widgets included in this repository
 
 ####Widgets that come with the Web Appbuilder(Developers Edition 1.1)
-| Widget Name  | version | Updated  | Issues  |   |
+| Widget Name  | Updated  | Issues  |   |
 |---|---|---|---|---|
-| About | w/WAB  | Yes  |   |   |
-| Analysis  | w/WAB  | Yes  |   |   |
-| Attribute Table | w/WAB  | Yes  |   |   |
-| BasemapGallery | w/WAB  | Yes  |   |   |
-| Bookmark | w/WAB  | Yes  |   |   |
-| Chart | w/WAB  | Yes  |   |   |
-| Coordinate | w/WAB  | Yes  |   |   |
-| Directions | w/WAB  | Yes  |   |   |
-| Draw | w/WAB  | Yes  |   |   |
-| Edit | w/WAB  | Yes  |   |   |
-| Geocoder | w/WAB  | Yes  |   |   |
-| Geoprocessing | w/WAB  | No  |   |   |
-| HomeButton | w/WAB  | Yes  |   |   |
-| LayerList | w/WAB  | Yes  |   |   |
-| Legend | w/WAB  | Yes  |   |   |
-| Measurement | w/WAB  | Yes  |   |   |
-| MyLocation | w/WAB  | Yes  |   |   |
-| OverviewMap | w/WAB  | Yes  |   |   |
-|Print | w/WAB  | Yes  |   |   |
-| Query | w/WAB  | Yes  |   |   |
-| Scalebar | w/WAB  | Yes  |   |   |
-| Splash | w/WAB  | Yes  |   |   |
-| Swipe | w/WAB  | Yes  |   |   |
-| TimeSlider | w/WAB  | Yes  |   |   |
+| About | 1/19/15  |   |   |
+| Analysis  | 1/19/15  |   |   |
+| Attribute Table | 1/19/15  |   |   |
+| BasemapGallery | 1/19/15  |   |   |
+| Bookmark | 1/19/15  |   |   |
+| Chart | 1/19/15  |   |   |
+| Coordinate | 1/19/15  |   |   |
+| Directions | 1/19/15  |   |   |
+| Draw | 1/19/15  |   |   |
+| Edit | 1/19/15  |   |   |
+| Geocoder | 1/19/15  |   |   |
+| Geoprocessing | 1/19/15  |   |   |
+| HomeButton | 1/19/15  |   |   |
+| LayerList | 1/19/15  |   |   |
+| Legend | 1/19/15  |   |   |
+| Measurement | 1/19/15  |   |   |
+| MyLocation | 1/19/15  |   |   |
+| OverviewMap | 1/19/15  |   |   |
+|Print | 1/19/15  |   |   |
+| Query | 1/19/15  |   |   |
+| Scalebar | 1/19/15  |   |   |
+| Splash | 1/19/15  |   |   |
+| Swipe | 1/19/15  |   |   |
+| TimeSlider | 1/19/15  |   |   |
 
 ####Widget from https://github.com/Esri/solutions-webappbuilder-widgets Repository
 | Widget Name  | version | Updated  | Issues  |   |
