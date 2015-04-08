@@ -28,7 +28,7 @@
 | Swipe | 3/19/15  |   |   |
 | TimeSlider | 3/19/15  |   |   |
 
-####Widget from https://github.com/Esri/solutions-webappbuilder-widgets Repository
+####Widget from [Esri/solutions-webappbuilder-widgets Repository](https://github.com/Esri/solutions-webappbuilder-widgets)
 | Widget Name  | Updated  | Issues  |   |
 |---|---|---|---|---|
 | BatchEditor | 4/6/15  |   |   |
