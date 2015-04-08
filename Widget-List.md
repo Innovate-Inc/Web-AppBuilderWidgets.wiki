@@ -49,11 +49,11 @@
 ####Custom Widgets
 | Widget Name  | version | Updated  | Issues  |   |
 |---|---|---|---|---|
-| eBasemapGallery | Beta 1.1  | 4/6/15  |   |   |
-| ElevationProfile | 1.1.2  | 4/6/15  |   |   |
+| [eBasemapGallery](https://geonet.esri.com/thread/119278) | Beta 1.1  | 4/6/15  |   |   |
+| [ElevationProfile](https://geonet.esri.com/thread/119278) | 1.1.2  | 4/6/15  |   |   |
 | elpaso |   | 4/6/15  |   |   |
-| eSearch | 1.1.3  | 4/6/15  |   |   |
-| Identify | 1.1.1  | 4/6/15  |   |   |
-| Share | 1.1.2  | 4/6/15  |   |   |
-| StreetView | 1.1  | 4/6/15  |   |   |
-| StreetViewPopup | 1.1.0.1  | 4/6/15  |   |   |
+| [eSearch](https://geonet.esri.com/thread/119278) | 1.1.3  | 4/6/15  |   |   |
+| [Identify](https://geonet.esri.com/thread/119278) | 1.1.1  | 4/6/15  |   |   |
+| [Share](https://geonet.esri.com/thread/119278) | 1.1.2  | 4/6/15  |   |   |
+| [StreetView](https://geonet.esri.com/thread/119278) | 1.1  | 4/6/15  |   |   |
+| [StreetViewPopup](https://geonet.esri.com/docs/DOC-3240) | 1.1.0.1  | 4/6/15  |   |   |
