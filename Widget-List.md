@@ -1,6 +1,6 @@
 ### Widgets included in this repository
 
-####Widgets that come with the Web Appbuilder(Developers Edition 1.1)
+####Widgets from the [Web Appbuilder(Developers Edition 1.1)](http://doc.arcgis.com/en/web-appbuilder/)
 | Widget Name  | Updated  | Issues  |   |
 |---|---|---|---|---|
 | About | 3/19/15  |   |   |
