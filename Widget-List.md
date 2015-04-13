@@ -57,4 +57,4 @@
 | [Share](https://geonet.esri.com/thread/119278) | 1.1.2  | 4/6/15  |   |   |
 | [StreetView](https://geonet.esri.com/thread/119278) | 1.1  | 4/6/15  |   |   |
 | [StreetViewPopup](https://geonet.esri.com/docs/DOC-3240) | 1.1.0.1  | 4/6/15  |   |   |
-| [Locallayer](https://github.com/cmndrbensisko/LocalLayer) | 1.5.1  | 4/16/15  |   |   |
+| [Locallayer](https://github.com/cmndrbensisko/LocalLayer) | 1.5.1  | 4/13/15  |   |   |
