@@ -54,6 +54,7 @@
 | elpaso |   | 4/6/15  |   |   |
 | [eSearch](https://geonet.esri.com/thread/119278) | 1.1.3  | 4/6/15  |   |   |
 | [Identify](https://geonet.esri.com/thread/119278) | 1.1.1  | 4/6/15  |   |   |
+| [Measure](https://geonet.esri.com/docs/DOC-3209) | 1.1.1  | 4/6/15  |   |   |
 | [Share](https://geonet.esri.com/thread/119278) | 1.1.2  | 4/6/15  |   |   |
 | [StreetView](https://geonet.esri.com/thread/119278) | 1.1  | 4/6/15  |   |   |
 | [StreetViewPopup](https://geonet.esri.com/docs/DOC-3240) | 1.1.0.1  | 4/6/15  |   |   |
