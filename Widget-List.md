@@ -55,7 +55,7 @@
 | [Identify](https://geonet.esri.com/docs/DOC-3250) | 1..0.4  | 12/7/15  |   |   |
 | [Measure](https://geonet.esri.com/docs/DOC-3209) | 1.2.2  | 11/6/15 |   |   |
 | [Share](https://geonet.esri.com/docs/DOC-3247) | 1.2.0.1  | 11/6/15  |   |   |
-| [StreetView](https://geonet.esri.com/docs/DOC-2991 | 1.2  | 11/6/15  |   |   |
+| [StreetView](https://geonet.esri.com/docs/DOC-2991) | 1.2  | 11/6/15  |   |   |
 | [StreetViewPopup](https://geonet.esri.com/docs/DOC-3240) | 1.1.0.1  | 4/6/15  |   |   |
 | [Locallayer](https://github.com/cmndrbensisko/LocalLayer) | 1.5.1  | 11/6/15  |   |   |
 | [Print Plus](https://geonet.esri.com/docs/DOC-3841) | 1.1.6  | 11/6/15  |   |   |
