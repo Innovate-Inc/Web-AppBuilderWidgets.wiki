@@ -1,6 +1,6 @@
 ### Widgets included in this repository
 
-####Widgets from the [Web Appbuilder(Developers Edition 1.1)](http://doc.arcgis.com/en/web-appbuilder/)
+####Widgets from the [Web Appbuilder(Developers Edition 1.2)](http://doc.arcgis.com/en/web-appbuilder/)
 | Widget Name  | Updated  | Issues  |   |
 |---|---|---|---|---|
 | About | 12/7/15  |   |   |
@@ -49,18 +49,17 @@
 ####Custom Widgets
 | Widget Name  | version | Updated  | Issues  |   |
 |---|---|---|---|---|
-| [eBasemapGallery](https://geonet.esri.com/thread/119278) | Beta 1.1  | 4/6/15  |   |   |
-| [ElevationProfile](https://geonet.esri.com/thread/119278) | 1.1.2  | 4/6/15  |   |   |
-| [eSearch](https://geonet.esri.com/thread/119278) | 1.1.3  | 4/6/15  |   |   |
-| [Identify](https://geonet.esri.com/thread/119278) | 1.1.1  | 4/6/15  |   |   |
-| [Measure](https://geonet.esri.com/docs/DOC-3209) | 1.1.1  | 4/6/15  |   |   |
-| [Share](https://geonet.esri.com/thread/119278) | 1.1.2  | 4/6/15  |   |   |
-| [StreetView](https://geonet.esri.com/thread/119278) | 1.1  | 4/6/15  |   |   |
+| [eBasemapGallery](https://geonet.esri.com/docs/DOC-2888) | 1.2.0.2  | 11/6/15  |   |   |
+| [ElevationProfile](https://geonet.esri.com/docs/DOC-3342) | 1.2  | 11/6/15  |   |   |
+| [eSearch](https://geonet.esri.com/docs/DOC-1731) | 1.2.0.6  | 12/7/15  |   |   |
+| [Identify](https://geonet.esri.com/docs/DOC-3250) | 1..0.4  | 12/7/15  |   |   |
+| [Measure](https://geonet.esri.com/docs/DOC-3209) | 1.2.2  | 11/6/15 |   |   |
+| [Share](https://geonet.esri.com/docs/DOC-3247) | 1.2.0.1  | 11/6/15  |   |   |
+| [StreetView](https://geonet.esri.com/docs/DOC-2991 | 1.2  | 11/6/15  |   |   |
 | [StreetViewPopup](https://geonet.esri.com/docs/DOC-3240) | 1.1.0.1  | 4/6/15  |   |   |
-| [Locallayer](https://github.com/cmndrbensisko/LocalLayer) | 1.5.1  | 4/13/15  |   |   |
-| [Print Plus](https://geonet.esri.com/docs/DOC-3841) | 1.1.4  | 5/12/15  |   |   |
-| [Swipe Plus](https://geonet.esri.com/docs/DOC-3825) | 1.1.2  | 5/12/15  |   |   |
-| [Adv. Draw](https://geonet.esri.com/docs/DOC-3256) | 1.1  | 5/12/15  |   |   |
+| [Locallayer](https://github.com/cmndrbensisko/LocalLayer) | 1.5.1  | 11/6/15  |   |   |
+| [Print Plus](https://geonet.esri.com/docs/DOC-3841) | 1.1.6  | 11/6/15  |   |   |
+| [Swipe Plus](https://geonet.esri.com/docs/DOC-3825) | 1.1.3  | 11/6/15  |   |   |
+| [Adv. Draw](https://geonet.esri.com/docs/DOC-3256) | 1.2  | 11/6/15  |   |   |
 | [Pan/ZoomIm/ZoomOut](https://geonet.esri.com/docs/DOC-3472) | 1.1.0 | 5/12/15  |   |   |
-| [Location Tool](https://geonet.esri.com/docs/DOC-3262) | 1.3| 5/12/15  |   |   |
-| [eDraw](https://github.com/magis-nc/esri-webappbuilder-widget-eDraw2) | | 5/12/15  |   |   |
+| [Location Tool](https://geonet.esri.com/docs/DOC-3262) | 1.3| 11/6/15  |   |   |
