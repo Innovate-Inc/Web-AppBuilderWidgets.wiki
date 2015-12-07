@@ -36,20 +36,15 @@
 ####Widget from [Esri/solutions-webappbuilder-widgets Repository](https://github.com/Esri/solutions-webappbuilder-widgets)
 | Widget Name  | Updated  | Issues  |   |
 |---|---|---|---|---|
-| BatchEditor | 4/6/15  |   |   |
-| BombThreat | 4/6/15  |   |   |
-| CI_KR_Chart | 4/6/15  |   |   |
-| CostAnalysis | 4/6/15  |   |   |
-| DirectionsWithBarriers | 4/6/15  |   |   |
-| ERG |  4/6/15  |   |   |
-| GeoLookup | 4/6/15  |   |   |
-| ImageInfo | 4/6/15  |   |   |
-| ImageMensuration | 4/6/15  |   |   |
-| ImageProperties | 4/6/15  |   |   |
-| ImageSelect | 4/6/15  |   |   |
-| MissionEditor | 4/6/15  |   |   |
-| NetworkTrace | 4/6/15 |   |   |
-| ServiceFeasibility | 4/6/15  |   |   |
+| BatchAttributeEditor | 11/3/15  |   |   |
+| BombThreat | 11/3/15  |   |   |
+| CI_KR_Chart | 11/3/15  |   |   |
+| ElevationProfileTable | 11/3/15  |   |   |
+| ERG |  11/3/15  |   |   |
+| ImageDiscovery | 11/3/15  |   |   |
+| NetworkTrace | 11/3/15 |   |   |
+| ServiceFeasibility | 11/3/15 |   |   |
+| SituationAwarness | 11/3/15 |   |   |
 
 ####Custom Widgets
 | Widget Name  | version | Updated  | Issues  |   |
