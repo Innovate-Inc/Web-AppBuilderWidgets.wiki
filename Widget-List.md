@@ -3,30 +3,35 @@
 ####Widgets from the [Web Appbuilder(Developers Edition 1.1)](http://doc.arcgis.com/en/web-appbuilder/)
 | Widget Name  | Updated  | Issues  |   |
 |---|---|---|---|---|
-| About | 3/19/15  |   |   |
-| Analysis  | 3/19/15  |   |   |
-| Attribute Table | 3/19/15  |   |   |
-| BasemapGallery | 3/19/15  |   |   |
-| Bookmark | 3/19/15  |   |   |
-| Chart | 3/19/15  |   |   |
-| Coordinate | 3/19/15  |   |   |
-| Directions | 3/19/15  |   |   |
-| Draw | 3/19/15  |   |   |
-| Edit | 3/19/15  |   |   |
-| Geocoder | 3/19/15  |   |   |
-| Geoprocessing | 3/19/15  |   |   |
-| HomeButton | 3/19/15  |   |   |
-| LayerList | 3/19/15  |   |   |
-| Legend | 3/19/15  |   |   |
-| Measurement | 3/19/15  |   |   |
-| MyLocation | 3/19/15  |   |   |
-| OverviewMap | 3/19/15  |   |   |
-|Print | 3/19/15  |   |   |
-| Query | 3/19/15  |   |   |
-| Scalebar | 3/19/15  |   |   |
-| Splash | 3/19/15  |   |   |
-| Swipe | 3/19/15  |   |   |
-| TimeSlider | 3/19/15  |   |   |
+| About | 12/7/15  |   |   |
+| Analysis  | 12/7/15  |   |   |
+| Attribute Table | 12/7/15  |   |   |
+| BasemapGallery | 12/7/15  |   |   |
+| Bookmark | 12/7/15  |   |   |
+| Chart | 12/7/15  |   |   |
+| Coordinate | 12/7/15  |   |   |
+| Directions | 12/7/15  |   |   |
+| Draw | 12/7/15  |   |   |
+| Edit | 12/7/15  |   |   |
+| GeoLookup | 12/7/15  |   |   |
+| Geoprocessing | 12/7/15  |   |   |
+| HomeButton | 12/7/15  |   |   |
+| IncidentAnalysis | 12/7/15  |   |   |
+| LayerList | 12/7/15  |   |   |
+| Legend | 12/7/15  |   |   |
+| Measurement | 12/7/15  |   |   |
+| MyLocation | 12/7/15  |   |   |
+| OverviewMap | 12/7/15  |   |   |
+|Print | 12/7/15  |   |   |
+| Query | 12/7/15  |   |   |
+| Scalebar | 12/7/15  |   |   |
+| Search | 12/7/15  |   |   |
+| Splash | 12/7/15  |   |   |
+| Stream | 12/7/15  |   |   |
+| Summary | 12/7/15  |   |   |
+| Swipe | 12/7/15  |   |   |
+| TimeSlider | 12/7/15  |   |   |
+| ZoomSlider | 12/7/15  |   |   |
 
 ####Widget from [Esri/solutions-webappbuilder-widgets Repository](https://github.com/Esri/solutions-webappbuilder-widgets)
 | Widget Name  | Updated  | Issues  |   |
