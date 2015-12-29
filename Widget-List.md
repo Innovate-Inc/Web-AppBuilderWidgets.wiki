@@ -1,50 +1,17 @@
 ### Widgets included in this repository
 
-####Widgets from the [Web Appbuilder(Developers Edition 1.2)](http://doc.arcgis.com/en/web-appbuilder/)
-| Widget Name  | Updated  | Issues  |   |
-|---|---|---|---|---|
-| About | 12/7/15  |   |   |
-| Analysis  | 12/7/15  |   |   |
-| Attribute Table | 12/7/15  |   |   |
-| BasemapGallery | 12/7/15  |   |   |
-| Bookmark | 12/7/15  |   |   |
-| Chart | 12/7/15  |   |   |
-| Coordinate | 12/7/15  |   |   |
-| Directions | 12/7/15  |   |   |
-| Draw | 12/7/15  |   |   |
-| Edit | 12/7/15  |   |   |
-| GeoLookup | 12/7/15  |   |   |
-| Geoprocessing | 12/7/15  |   |   |
-| HomeButton | 12/7/15  |   |   |
-| IncidentAnalysis | 12/7/15  |   |   |
-| LayerList | 12/7/15  |   |   |
-| Legend | 12/7/15  |   |   |
-| Measurement | 12/7/15  |   |   |
-| MyLocation | 12/7/15  |   |   |
-| OverviewMap | 12/7/15  |   |   |
-|Print | 12/7/15  |   |   |
-| Query | 12/7/15  |   |   |
-| Scalebar | 12/7/15  |   |   |
-| Search | 12/7/15  |   |   |
-| Splash | 12/7/15  |   |   |
-| Stream | 12/7/15  |   |   |
-| Summary | 12/7/15  |   |   |
-| Swipe | 12/7/15  |   |   |
-| TimeSlider | 12/7/15  |   |   |
-| ZoomSlider | 12/7/15  |   |   |
-
 ####Widget from [Esri/solutions-webappbuilder-widgets Repository](https://github.com/Esri/solutions-webappbuilder-widgets)
-| Widget Name  | Updated  | Issues  |   |
+| Widget Name  | Updated  |  |
 |---|---|---|---|---|
-| BatchAttributeEditor | 11/3/15  |   |   |
-| BombThreat | 11/3/15  |   |   |
-| CI_KR_Chart | 11/3/15  |   |   |
-| ElevationProfileTable | 11/3/15  |   |   |
-| ERG |  11/3/15  |   |   |
-| ImageDiscovery | 11/3/15  |   |   |
-| NetworkTrace | 11/3/15 |   |   |
-| ServiceFeasibility | 11/3/15 |   |   |
-| SituationAwarness | 11/3/15 |   |   |
+| BombThreat | 12/29/2015  |   |   |
+| CI_KR_Chart | 12/29/2015  |   |   |
+| ElevationProfileTable | 12/29/2015  |   |   |
+| ERG |  12/29/2015  |   |   |
+| FilterEditor |  12/29/2015  |   |   |
+| ImageDiscovery | 12/29/2015  |   |   |
+| NetworkTrace | 12/29/2015 |   |   |
+| ServiceFeasibility | 12/29/2015 |   |   |
+| SituationAwarness | 12/29/2015 |   |   |
 
 ####Custom Widgets
 | Widget Name  | version | Updated  | Issues  |   |
