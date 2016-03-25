@@ -19,6 +19,7 @@
 | [AdvDraw](https://geonet.esri.com/docs/DOC-3256) | 1.2| 12/29/2015 |  |  |
 | [eBasemapGallery](https://geonet.esri.com/docs/DOC-2888) | 1.3 | 12/23/2015 | 1.3 |  |
 | [eBookmark](https://geonet.esri.com/docs/DOC-6889) | 1.3 | 12/23/2015 | 1.3  |  |
+| [eDraw](https://geonet.esri.com/thread/122331) | 1.3 | 10/22/2015 | 1.3  |  |
 | [ElevationProfile](https://geonet.esri.com/docs/DOC-3342) | 1.3 | 12/23/2015 | 1.3 |  |
 | [eLocate](https://geonet.esri.com/docs/DOC-7046) | 1.3 | 12/23/2015| 1.3 |  |
 | [EnhancedQuery](https://geonet.esri.com/people/kmsagis/blog/2015/06/09/kevins-custom-wab-widgets) | alpha1 | 12/24/2015 |||
